@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(210, 46%, 95%);
+  height: 100vh;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  padding: 40px;
+
+}
+.main-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: var(2rem);
+  grid-template-areas:
+    "t-1 t-1 t-2 t-5"
+    "t-3 t-4 t-4 t-5";
+
+  margin: var(4rem) ;
+  column-gap: 2rem;
+  row-gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+.t1 {
+  grid-area: t-1;
+  border-radius: 0.5rem;
+  background-color: hsl(263, 55%, 52%);
+  color: white;
+ /* background-image: ; */
+   padding: 2rem;
+ 
+
+}
+.avatar {
+  border-radius: 100px;
+  border: 2px solid;
+ 
+}
+.f2{
+  font-size: 0.8000rem;
+  display: block;
+  color: white;
+}
+.f1{
+  font-size: 0.6000rem;
+  color: white;
+  
+}
+.matn{
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: white;
+  line-height: 1.4;
+}
+.flex{
+  display: flex;
+}
+.matn-2{
+  font-size: 0.8000;
+  color: hsl(0, 0%, 81%);
+}
+.t2{
+  grid-area: t-2;
+  border-radius: 0.5rem;
+  background-color: hsl(217, 19%, 35%);
+    padding: 2rem;
+    
+}
+.t3{
+  grid-area: t-3;
+  border-radius: 0.5rem;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(217, 19%, 35%);
+    padding: 2rem;
+  
+}
+.f3{
+  font-size: 0.8000rem;
+   display: block;
+}
+.f4{
+ color: hsl(217, 19%, 35%);
+ font-size: 0.6000rem;
+
+}
+.matnj{
+   margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: hsl(217, 19%, 35%);
+  line-height: 1.4;
+}
+.matnjj{
+   font-size: 0.8000rem;
+     color: hsl(217, 19%, 35%);
+}
+.t4{
+  grid-area: t-4;
+  border-radius: 0.5rem;
+  background-color: hsl(219, 29%, 14%);
+  padding: 2rem;
+  
+}
+.t5{
+  grid-area: t-5;
+  border-radius: 0.5rem;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(217, 19%, 35%);
+    padding: 2rem;
+     
+}
+.matnjjj{
+  font-size: 0.8000rem;
+     color: hsl(217, 19%, 35%);
+     line-height: 25px;
+}
